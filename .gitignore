@@ -1,0 +1,43 @@
+# Secrets and local user configs
+.env
+.env.*
+user-settings.json
+application-local.yml
+
+# Logs and generated outputs
+*.log
+jarvis_output.txt
+jarvis_report.docx
+jarvis_report.pptx
+
+# Java / Maven
+Jarvis/target/
+Jarvis/.idea/
+Jarvis/*.iml
+*.class
+
+# Node / Vite / Tauri
+omni-desktop/node_modules/
+omni-desktop/dist/
+omni-desktop/src-tauri/target/
+omni-desktop/src-tauri/resources/
+
+# C++ / Visual Studio / CMake / large local models
+jarvis-voice-cpp/.vs/
+jarvis-voice-cpp/out/
+jarvis-voice-cpp/build/
+jarvis-voice-cpp/onnxruntime/
+jarvis-voice-cpp/ggml-base.bin
+jarvis-voice-cpp/models/*.onnx
+*.pdb
+*.ilk
+*.ipch
+*.VC.db
+
+# Piper upstream build artifacts
+piper1-gpl/libpiper/download/
+piper1-gpl/libpiper/build/
+piper1-gpl/libpiper/lib/
+piper1-gpl/libpiper/install/
+*.zip
+*.tar.gz

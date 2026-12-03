@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme='obsidian'] {
+  --bg-app: #0b0f14;
+  --bg-sidebar: #0e131a;
+  --bg-card: #121820;
+  --bg-muted: #161f2b;
+  --border: #1f2937;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #64748b;
+  --scrollbar-thumb: #263244;
+  --scrollbar-track: #0b0f14;
+}
+
+[data-theme='paper'] {
+  --bg-app: #f4f6f8;
+  --bg-sidebar: #ffffff;
+  --bg-card: #ffffff;
+  --bg-muted: #eef2f6;
+  --border: #d1d5db;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --scrollbar-thumb: #cbd5e1;
+  --scrollbar-track: #f4f6f8;
+}
+
+:root,
+[data-accent='mint'] {
+  --accent-rgb: 52 211 153;
+  --accent-hex: #34d399;
+  --accent-fg: #052e1e;
+  --accent-ink: #34d399;
+}
+
+[data-theme='paper'][data-accent='mint'] {
+  --accent-ink: #059669;
+}
+
+[data-accent='orange'] {
+  --accent-rgb: 249 115 22;
+  --accent-hex: #f97316;
+  --accent-fg: #ffffff;
+  --accent-ink: #fb923c;
+}
+
+[data-theme='paper'][data-accent='orange'] {
+  --accent-ink: #ea580c;
+}
+
+[data-accent='cobalt'] {
+  --accent-rgb: 59 130 246;
+  --accent-hex: #3b82f6;
+  --accent-fg: #ffffff;
+  --accent-ink: #60a5fa;
+}
+
+[data-theme='paper'][data-accent='cobalt'] {
+  --accent-ink: #2563eb;
+}
+
+[data-accent='mono'] {
+  --accent-rgb: 148 163 184;
+  --accent-hex: #94a3b8;
+  --accent-fg: #0f172a;
+  --accent-ink: #cbd5e1;
+}
+
+[data-theme='paper'][data-accent='mono'] {
+  --accent-ink: #475569;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+}
+
+[data-tauri-drag-region] {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.text-accent-ink {
+  color: var(--accent-ink);
+}
+
+/* Industrial thin scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--accent-rgb) / 0.65);
+}
+
+/* Custom range slider for Failover socket timeout */
+input[type='range'].omni-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: var(--border);
+  outline: none;
+}
+
+input[type='range'].omni-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: rgb(var(--accent-rgb));
+  border: 2px solid var(--bg-card);
+  cursor: pointer;
+}
